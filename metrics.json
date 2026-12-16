@@ -1,0 +1,230 @@
+{
+  "dataset": "iitolstykh/LLMTrace_classification",
+  "seed": 42,
+  "block_counts": {
+    "train": 30,
+    "validation": 8,
+    "test": 12
+  },
+  "dataset_sizes": {
+    "train": 411440,
+    "validation": 86696,
+    "test": 90950
+  },
+  "max_chars": 6000,
+  "sklearn_version": "1.8.0",
+  "seconds_fit_eval": 17.71,
+  "counts": {
+    "train": {
+      "n": 3000,
+      "class": {
+        "0": 1211,
+        "1": 1789
+      },
+      "lang": {
+        "ru": 2400,
+        "eng": 600
+      }
+    },
+    "validation": {
+      "n": 800,
+      "class": {
+        "1": 487,
+        "0": 313
+      },
+      "lang": {
+        "ru": 600,
+        "eng": 200
+      }
+    },
+    "test": {
+      "n": 1199,
+      "class": {
+        "1": 720,
+        "0": 479
+      },
+      "lang": {
+        "ru": 500,
+        "eng": 699
+      }
+    }
+  },
+  "discarded": {
+    "train": {},
+    "validation": {},
+    "test": {
+      "short": 1
+    }
+  },
+  "features": {
+    "char": 60000,
+    "word": 30000
+  },
+  "candidates": [
+    {
+      "C": 0.5,
+      "n": 800,
+      "accuracy": 0.82,
+      "balanced_accuracy": 0.8247600553693146,
+      "precision": 0.8906605922551253,
+      "recall": 0.8028747433264887,
+      "f1_ai": 0.8444924406047516,
+      "f1_macro": 0.815421294486352,
+      "roc_auc": 0.9065413203351024,
+      "matrix": [
+        [
+          265,
+          48
+        ],
+        [
+          96,
+          391
+        ]
+      ]
+    },
+    {
+      "C": 2.0,
+      "n": 800,
+      "accuracy": 0.84,
+      "balanced_accuracy": 0.8423286601806719,
+      "precision": 0.8980044345898004,
+      "recall": 0.8316221765913757,
+      "f1_ai": 0.8635394456289979,
+      "f1_macro": 0.8350929856543781,
+      "roc_auc": 0.9210003214569216,
+      "matrix": [
+        [
+          267,
+          46
+        ],
+        [
+          82,
+          405
+        ]
+      ]
+    },
+    {
+      "C": 8.0,
+      "n": 800,
+      "accuracy": 0.84375,
+      "balanced_accuracy": 0.8436964921833485,
+      "precision": 0.8934782608695652,
+      "recall": 0.8439425051334702,
+      "f1_ai": 0.8680042238648363,
+      "f1_macro": 0.8382900139232299,
+      "roc_auc": 0.9252514252350243,
+      "matrix": [
+        [
+          264,
+          49
+        ],
+        [
+          76,
+          411
+        ]
+      ]
+    }
+  ],
+  "best_C": 8.0,
+  "test": {
+    "n": 1199,
+    "accuracy": 0.8515429524603837,
+    "balanced_accuracy": 0.845641962421712,
+    "precision": 0.8774373259052924,
+    "recall": 0.875,
+    "f1_ai": 0.8762169680111266,
+    "f1_macro": 0.84540015067223,
+    "roc_auc": 0.9262004175365346,
+    "matrix": [
+      [
+        391,
+        88
+      ],
+      [
+        90,
+        630
+      ]
+    ]
+  },
+  "by_lang": {
+    "ru": {
+      "n": 500,
+      "accuracy": 0.828,
+      "balanced_accuracy": 0.825,
+      "precision": 0.8439716312056738,
+      "recall": 0.85,
+      "f1_ai": 0.8469750889679716,
+      "f1_macro": 0.8253140285022507,
+      "roc_auc": 0.909237012987013,
+      "matrix": [
+        [
+          176,
+          44
+        ],
+        [
+          42,
+          238
+        ]
+      ]
+    },
+    "eng": {
+      "n": 699,
+      "accuracy": 0.8683834048640916,
+      "balanced_accuracy": 0.8605124605124606,
+      "precision": 0.8990825688073395,
+      "recall": 0.8909090909090909,
+      "f1_ai": 0.8949771689497716,
+      "f1_macro": 0.8593659791109012,
+      "roc_auc": 0.9391716391716391,
+      "matrix": [
+        [
+          215,
+          44
+        ],
+        [
+          48,
+          392
+        ]
+      ]
+    }
+  },
+  "majority_class": 1,
+  "examples": [
+    {
+      "lang": "ru",
+      "label": 0,
+      "row_idx": 8003,
+      "prefix": "Отличное месторасположение, просторная и",
+      "p_ai": 0.5132413051365966,
+      "prediction": 1
+    },
+    {
+      "lang": "ru",
+      "label": 1,
+      "row_idx": 8000,
+      "prefix": "Броснан с Гариком Лэном",
+      "p_ai": 0.03125070896358072,
+      "prediction": 0
+    },
+    {
+      "lang": "eng",
+      "label": 0,
+      "row_idx": 54901,
+      "prefix": "By. Press Association Reporter.",
+      "p_ai": 0.13122324634989824,
+      "prediction": 0
+    },
+    {
+      "lang": "eng",
+      "label": 1,
+      "row_idx": 54906,
+      "prefix": "We often find ourselves",
+      "p_ai": 0.7150108811267968,
+      "prediction": 1
+    }
+  ],
+  "majority_baseline": {
+    "accuracy": 0.6005004170141784,
+    "f1_macro": 0.3751954142782699
+  }
+}
