@@ -1,0 +1,14 @@
+name: llmtrace-detector
+
+services:
+  detector:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "${LLMTRACE_BIND:-0.0.0.0}:${LLMTRACE_PORT:-8502}:8501"
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL

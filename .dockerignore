@@ -1,0 +1,7 @@
+*
+!Dockerfile
+!requirements.txt
+!app.py
+!predict.py
+!metrics.json
+!model.joblib
